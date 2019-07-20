@@ -1,4 +1,4 @@
-## Need Copier or Printer Repair?
+## [Need Copier or Printer Repair?](https://copierservicemn.com/copiers-printer-repair/minneapolis/)
 ***
 
 ### (763)509-0054
